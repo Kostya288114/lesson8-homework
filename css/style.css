@@ -1,0 +1,77 @@
+@import url("reset.css");
+
+
+
+.div2 {
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+
+
+img:last-child {
+  margin-bottom: 0px;
+}
+
+
+
+div {
+  margin-bottom: 30px;
+  border-color: rgb(255, 125, 125);
+  border-radius: 20px;
+  background-color: rgb(255, 125, 125);
+  border-style: solid;
+  border-width: 4px;
+  border-radius: 5px;
+  align-items: center;
+  margin-left: 30px;
+  margin-right: 30px;
+}
+
+
+img {
+  margin-bottom: 20px;
+}
+
+
+
+p {
+  font-family: Lato, sans-serif;
+  font-weight: 700;
+  color: rgb(255, 50, 50);
+  font-size: 40px;
+}
+
+.pHeader {
+  color: rgb(99, 114, 172);
+  background-color: rgb(181, 181, 255);
+  border-radius: 20px;
+  margin-top: 0px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+
+.footer {
+  color: rgb(99, 114, 172);
+  background-color: rgb(181, 181, 255);
+  margin-bottom: 0px;
+  margin-top: 0px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  
+}
+
+footer {
+  margin-bottom: -7px;
+  border-color: rgb(181, 181, 255);
+  border-style: solid;
+  border-width: 4px;
+  border-radius: 5px;
+}
+
+
+body {
+  margin: 0px;
+  text-align: center;
+}
